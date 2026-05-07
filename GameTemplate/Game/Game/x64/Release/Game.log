@@ -1,0 +1,28 @@
+﻿  RhythmGame.cpp
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\Game\RhythmGame.cpp(110,29): warning C4244: '引数': 'int' から 'float' への変換です。データが失われる可能性があります。
+  (ソース ファイル '/RhythmGame.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\Game\RhythmGame.cpp(927,28): warning C4305: '引数': 'double' から 'const float' へ切り詰めます。
+  (ソース ファイル '/RhythmGame.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\Game\RhythmGame.cpp(1008,32): warning C4244: '引数': 'int' から 'float' への変換です。データが失われる可能性があります。
+  (ソース ファイル '/RhythmGame.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\Game\RhythmGame.cpp(1024,32): warning C4244: '引数': 'int' から 'float' への変換です。データが失われる可能性があります。
+  (ソース ファイル '/RhythmGame.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\Game\RhythmGame.cpp(1041,32): warning C4244: '引数': 'int' から 'float' への変換です。データが失われる可能性があります。
+  (ソース ファイル '/RhythmGame.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\Game\RhythmGame.cpp(1074,33): warning C4244: '引数': 'int' から 'float' への変換です。データが失われる可能性があります。
+  (ソース ファイル '/RhythmGame.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\Game\RhythmGame.cpp(1122,32): warning C4244: '引数': 'int' から 'float' への変換です。データが失われる可能性があります。
+  (ソース ファイル '/RhythmGame.cpp' をコンパイルしています)
+  
+  コード生成しています。
+  1 of 12520 functions (<0.1%) were compiled, the rest were copied from previous compilation.
+    0 functions were new in current compilation
+    77 functions had inline decision re-evaluated but remain unchanged
+  コード生成が終了しました。
+  Game.vcxproj -> C:\git\LLSIFAS\LLSIFAS\GameTemplate\Game\x64\Release\Game.exe

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs>
+    <ProjectOutput>
+      <FullPath>C:\git\LLSIFAS\LLSIFAS\GameTemplate\Game\x64\Release\Game.exe</FullPath>
+    </ProjectOutput>
+  </ProjectOutputs>
+  <ContentFiles>
+    <ContentFile>
+      <FullPath>C:\git\LLSIFAS\LLSIFAS\GameTemplate\Game\x64\Release\PMX_PS.cso</FullPath>
+    </ContentFile>
+    <ContentFile>
+      <FullPath>C:\git\LLSIFAS\LLSIFAS\GameTemplate\Game\x64\Release\PMX_VS.cso</FullPath>
+    </ContentFile>
+  </ContentFiles>
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>

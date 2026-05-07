@@ -1,0 +1,589 @@
+﻿  k2EngineLowPreCompile.cpp
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\ModelRender.h(3,10): warning C4067: プリプロセッサ ディレクティブの後に余分な文字がありました - 改行が必要です
+  (ソース ファイル 'k2EngineLowPreCompile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\k2EngineLowPreCompile.h(119,10): warning C4067: プリプロセッサ ディレクティブの後に余分な文字がありました - 改行が必要です
+  (ソース ファイル 'k2EngineLowPreCompile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\k2EngineLowPreCompile.h(120,10): warning C4067: プリプロセッサ ディレクティブの後に余分な文字がありました - 改行が必要です
+  (ソース ファイル 'k2EngineLowPreCompile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\k2EngineLowPreCompile.h(121,9): warning C4067: プリプロセッサ ディレクティブの後に余分な文字がありました - 改行が必要です
+  (ソース ファイル 'k2EngineLowPreCompile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\k2EngineLowPreCompile.h(124,10): warning C4067: プリプロセッサ ディレクティブの後に余分な文字がありました - 改行が必要です
+  (ソース ファイル 'k2EngineLowPreCompile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\k2EngineLowPreCompile.h(125,10): warning C4067: プリプロセッサ ディレクティブの後に余分な文字がありました - 改行が必要です
+  (ソース ファイル 'k2EngineLowPreCompile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\VMDAnimPlayer.h(11,11): warning C4099: 'nsK2EngineLow::PMXModel': タイプ名は最初 'struct' として使われていましたが 'class' として使われています。
+  (ソース ファイル 'k2EngineLowPreCompile.cpp' をコンパイルしています)
+      C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\pmxLoader.h(334,12):
+      'nsK2EngineLow::PMXModel' の宣言を確認してください
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\ExEngine\bulletPhysics\src\LinearMath\btAlignedObjectArray.h(276,10): warning C5033: 'register' は、サポートされなくなったストレージ クラスです
+  (ソース ファイル 'k2EngineLowPreCompile.cpp' をコンパイルしています)
+      C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\ExEngine\bulletPhysics\src\LinearMath\btAlignedObjectArray.h(276,10):
+      テンプレートインスタンス化コンテキスト (最初に最も古いもの) は
+          C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\ExEngine\bulletPhysics\src\BulletCollision\BroadphaseCollision\btDbvt.h(382,46):
+          コンパイル対象の クラス テンプレート インスタンス化 'btAlignedObjectArray<btDbvt::sStkNPS>' のリファレンスを確認してください
+          C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\ExEngine\bulletPhysics\src\LinearMath\btAlignedObjectArray.h(274,26):
+          クラス テンプレート メンバー関数 'void btAlignedObjectArray<btDbvt::sStkNPS>::push_back(const T &)' のコンパイル中
+          with
+          [
+              T=btDbvt::sStkNPS
+          ]
+              C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\ExEngine\bulletPhysics\src\BulletCollision\BroadphaseCollision\btDbvt.h(384,35):
+              'btDbvt::allocate' の 'btAlignedObjectArray<btDbvt::sStkNPS>::push_back' への最初の参照を参照してください
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\ExEngine\bulletPhysics\src\LinearMath\btAlignedObjectArray.h(220,10): warning C5033: 'register' は、サポートされなくなったストレージ クラスです
+  (ソース ファイル 'k2EngineLowPreCompile.cpp' をコンパイルしています)
+      C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\ExEngine\bulletPhysics\src\LinearMath\btAlignedObjectArray.h(220,10):
+      テンプレートインスタンス化コンテキスト (最初に最も古いもの) は
+          C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\ExEngine\bulletPhysics\src\BulletCollision\CollisionShapes\btTriangleInfoMap.h(58,35):
+          コンパイル対象の クラス テンプレート インスタンス化 'btHashMap<btHashInt,btTriangleInfo>' のリファレンスを確認してください
+          C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\ExEngine\bulletPhysics\src\LinearMath\btHashMap.h(227,31):
+          コンパイル対象の クラス テンプレート インスタンス化 'btAlignedObjectArray<Value>' のリファレンスを確認してください
+          with
+          [
+              Value=btTriangleInfo
+          ]
+          C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\ExEngine\bulletPhysics\src\LinearMath\btAlignedObjectArray.h(218,26):
+          クラス テンプレート メンバー関数 'void btAlignedObjectArray<Value>::resize(int,const T &)' のコンパイル中
+          with
+          [
+              Value=btTriangleInfo,
+              T=btTriangleInfo
+          ]
+              C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\ExEngine\bulletPhysics\src\BulletCollision\CollisionShapes\btTriangleInfoMap.h(224,21):
+              'btTriangleInfoMap::deSerialize' の 'btAlignedObjectArray<Value>::resize' への最初の参照を参照してください
+          with
+          [
+              Value=btTriangleInfo
+          ]
+  
+  Cell.cpp
+  NaviMesh.cpp
+  Path.cpp
+  PathFinding.cpp
+  Bloom.cpp
+  BoneNode.cpp
+  DiamondWipe.cpp
+  FontRender.cpp
+  GamePad.cpp
+  IRender.cpp
+  Light.cpp
+  ModelRender.cpp
+  PMXLoaderTestUtils.cpp
+  PMXPhysics.cpp
+  PMXRender.cpp
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\PMXRender.cpp(1,9): warning C4603: 'NOMINMAX': マクロが定義されていないか、プリコンパイル済みヘッダーが使用している定義とは異なります
+  (ソース ファイル '/PMXRender.cpp' をコンパイルしています)
+      C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\PMXRender.cpp(1,9):
+      ここで定義するのではなくプリコンパイル済みヘッダーにマクロを追加します
+      C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\PMXRender.cpp(3,1):
+      プリコンパイル済みヘッダーの使用
+  
+  RenderingEngine.cpp
+  SE.cpp
+  Shadow.cpp
+  SkyCube.cpp
+  SpriteRender.cpp
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\SpriteRender.cpp(14,21): warning C4244: '=': 'const float' から 'UINT' への変換です。データが失われる可能性があります。
+  (ソース ファイル '/SpriteRender.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\SpriteRender.cpp(15,22): warning C4244: '=': 'const float' から 'UINT' への変換です。データが失われる可能性があります。
+  (ソース ファイル '/SpriteRender.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\SpriteRender.cpp(29,21): warning C4244: '=': 'const float' から 'UINT' への変換です。データが失われる可能性があります。
+  (ソース ファイル '/SpriteRender.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\SpriteRender.cpp(30,22): warning C4244: '=': 'const float' から 'UINT' への変換です。データが失われる可能性があります。
+  (ソース ファイル '/SpriteRender.cpp' をコンパイルしています)
+  
+  コンパイル中...
+  UIGaugeArc.cpp
+  VMDAnimPlayer.cpp
+  VMDLoader.cpp
+  VertexBufferVRAM.cpp
+  Gameobjectmanager.cpp
+  IGameObject.cpp
+  AABB.cpp
+  BSP.cpp
+  Animation.cpp
+  AnimationClip.cpp
+  AnimationPlayController.cpp
+  Camera.cpp
+  ConstantBuffer.cpp
+  DescriptorHeap.cpp
+  FrameBuffer.cpp
+  GPUBuffer.cpp
+  GaussianBlur.cpp
+  GraphicsEngine.cpp
+  IndexBuffer.cpp
+  Material.cpp
+  コンパイル中...
+  MeshParts.cpp
+  Model.cpp
+  NullTextureMaps.cpp
+  PipelineState.cpp
+  RWStructuredBuffer.cpp
+  RenderTarget.cpp
+  RootSignature.cpp
+  Shader.cpp
+  Skeleton.cpp
+  Sprite.cpp
+  StructuredBuffer.cpp
+  Texture.cpp
+  VertexBuffer.cpp
+  Effect.cpp
+  EffectEmitter.cpp
+  EffectEngine.cpp
+  Font.cpp
+  FontEngine.cpp
+  BLASBuffer.cpp
+  RaytracingDescriptorHeaps.cpp
+  コンパイル中...
+  RaytracingEngine.cpp
+  RaytracingInstance.cpp
+  RaytracingPSO.cpp
+  RaytracingShaderTable.cpp
+  RaytracingWorld.cpp
+  TLASBuffer.cpp
+  k2EngineLow.cpp
+  CaslFile.cpp
+  Level2D.cpp
+  MapChip2D.cpp
+  Level.cpp
+  MapChip.cpp
+  TklFile.cpp
+  Matrix.cpp
+  Vector.cpp
+  SyncOnlineTwoPlayerMatchEngine.cpp
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\online\SyncOnlineTwoPlayerMatchEngine.cpp(60,64): warning C4244: '引数': 'const float' から 'int' への変換です。データが失われる可能性があります。
+  (ソース ファイル '/online/SyncOnlineTwoPlayerMatchEngine.cpp' をコンパイルしています)
+  
+  BoxCollider.cpp
+  CapsuleCollider.cpp
+  CharacterController.cpp
+  DebugWireframe.cpp
+  コンパイル中...
+  MeshCollider.cpp
+  Physics.cpp
+  PhysicsGhostObject.cpp
+  PhysicsStaticObject.cpp
+  RigidBody.cpp
+  SphereCollider.cpp
+  pmxLoader.cpp
+  SoundEngine.cpp
+  SoundSource.cpp
+  WaveFile.cpp
+  WaveFileBank.cpp
+  TkaFile.cpp
+  TkmFile.cpp
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\tkFile\TkmFile.cpp(262,29): warning C4477: 'sprintf' : 書式文字列 '%s' には、型 'char *' の引数が必要ですが、可変個引数 1 は型 'std::string' です
+  (ソース ファイル '/tkFile/TkmFile.cpp' をコンパイルしています)
+  
+C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\include\format(42): warning STL4038: The contents of <format> are available only with C++20 or later.
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\tkFile\TkmFile.cpp(529,41): warning C4267: '=': 'size_t' から 'uint16_t' に変換しました。データが失われているかもしれません。
+  (ソース ファイル '/tkFile/TkmFile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\tkFile\TkmFile.cpp(530,35): warning C4244: '=': 'uint16_t' から 'uint8_t' への変換です。データが失われる可能性があります。
+  (ソース ファイル '/tkFile/TkmFile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\tkFile\TkmFile.cpp(536,73): warning C4267: '=': 'size_t' から 'uint32_t' に変換しました。データが失われているかもしれません。
+  (ソース ファイル '/tkFile/TkmFile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\tkFile\TkmFile.cpp(537,74): warning C4267: '=': 'size_t' から 'uint32_t' に変換しました。データが失われているかもしれません。
+  (ソース ファイル '/tkFile/TkmFile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\tkFile\TkmFile.cpp(546,32): warning C4267: '初期化中': 'size_t' から 'uint32_t' に変換しました。データが失われているかもしれません。
+  (ソース ファイル '/tkFile/TkmFile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\tkFile\TkmFile.cpp(553,36): warning C4267: '=': 'size_t' から 'uint32_t' に変換しました。データが失われているかもしれません。
+  (ソース ファイル '/tkFile/TkmFile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\tkFile\TkmFile.cpp(600,30): warning C4018: '<': signed と unsigned の数値を比較しようとしました。
+  (ソース ファイル '/tkFile/TkmFile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\tkFile\TkmFile.cpp(601,30): warning C4267: '初期化中': 'size_t' から 'uint32_t' に変換しました。データが失われているかもしれません。
+  (ソース ファイル '/tkFile/TkmFile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\tkFile\TkmFile.cpp(627,34): warning C4267: '+=': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+  (ソース ファイル '/tkFile/TkmFile.cpp' をコンパイルしています)
+  
+C:\git\LLSIFAS\LLSIFAS\GameTemplate\k2EngineLow\tkFile\TkmFile.cpp(663,20): warning C4267: '初期化中': 'size_t' から 'int' に変換しました。データが失われているかもしれません。
+  (ソース ファイル '/tkFile/TkmFile.cpp' をコンパイルしています)
+  
+  TknFile.cpp
+  TksFile.cpp
+xaudio2.lib(XAudio2_9.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR は d3d12.lib(d3d12.dll) で定義されています。2 つ目以降の定義は無視されます。
+winmm.lib(WINMM.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR は d3d12.lib(d3d12.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(bcrypt.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR は d3d12.lib(d3d12.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __IMPORT_DESCRIPTOR_WINMM は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR は d3d12.lib(d3d12.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: WINMM_NULL_THUNK_DATA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: "__declspec(dllimport) int __cdecl mciExecute(char const *)" (__imp_?mciExecute@@YAHPEBD@Z) は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: "int __cdecl mciExecute(char const *)" (?mciExecute@@YAHPEBD@Z) は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_CloseDriver は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: CloseDriver は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_DefDriverProc は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: DefDriverProc は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_DriverCallback は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: DriverCallback は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_DrvGetModuleHandle は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: DrvGetModuleHandle は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_GetDriverModuleHandle は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: GetDriverModuleHandle は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_OpenDriver は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: OpenDriver は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_PlaySound は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: PlaySound は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_PlaySoundA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: PlaySoundA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_PlaySoundW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: PlaySoundW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_SendDriverMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: SendDriverMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_WOWAppExit は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: WOWAppExit は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_auxGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: auxGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_auxGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: auxGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_auxGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: auxGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_auxGetVolume は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: auxGetVolume は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_auxOutMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: auxOutMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_auxSetVolume は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: auxSetVolume は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_joyConfigChanged は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: joyConfigChanged は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_joyGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: joyGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_joyGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: joyGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_joyGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: joyGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_joyGetPos は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: joyGetPos は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_joyGetPosEx は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: joyGetPosEx は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_joyGetThreshold は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: joyGetThreshold は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_joyReleaseCapture は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: joyReleaseCapture は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_joySetCapture は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: joySetCapture は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_joySetThreshold は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: joySetThreshold は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciDriverNotify は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciDriverNotify は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciDriverYield は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciDriverYield は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciFreeCommandResource は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciFreeCommandResource は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciGetCreatorTask は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciGetCreatorTask は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciGetDeviceIDA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciGetDeviceIDA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciGetDeviceIDFromElementIDA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciGetDeviceIDFromElementIDA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciGetDeviceIDFromElementIDW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciGetDeviceIDFromElementIDW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciGetDeviceIDW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciGetDeviceIDW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciGetDriverData は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciGetDriverData は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciGetErrorStringA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciGetErrorStringA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciGetErrorStringW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciGetErrorStringW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciGetYieldProc は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciGetYieldProc は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciLoadCommandResource は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciLoadCommandResource は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciSendCommandA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciSendCommandA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciSendCommandW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciSendCommandW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciSendStringA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciSendStringA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciSendStringW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciSendStringW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciSetDriverData は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciSetDriverData は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mciSetYieldProc は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mciSetYieldProc は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiConnect は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiConnect は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiDisconnect は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiDisconnect は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInAddBuffer は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInAddBuffer は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInGetErrorTextA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInGetErrorTextA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInGetErrorTextW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInGetErrorTextW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInGetID は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInGetID は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInOpen は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInOpen は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInPrepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInPrepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInReset は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInReset は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInStart は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInStart は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInStop は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInStop は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiInUnprepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiInUnprepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutCacheDrumPatches は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutCacheDrumPatches は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutCachePatches は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutCachePatches は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutGetErrorTextA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutGetErrorTextA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutGetErrorTextW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutGetErrorTextW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutGetID は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutGetID は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutGetVolume は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutGetVolume は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutLongMsg は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutLongMsg は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutOpen は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutOpen は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutPrepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutPrepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutReset は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutReset は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutSetVolume は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutSetVolume は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutShortMsg は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutShortMsg は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiOutUnprepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiOutUnprepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiStreamClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiStreamClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiStreamOpen は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiStreamOpen は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiStreamOut は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiStreamOut は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiStreamPause は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiStreamPause は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiStreamPosition は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiStreamPosition は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiStreamProperty は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiStreamProperty は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiStreamRestart は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiStreamRestart は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_midiStreamStop は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: midiStreamStop は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerGetControlDetailsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerGetControlDetailsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerGetControlDetailsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerGetControlDetailsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerGetID は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerGetID は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerGetLineControlsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerGetLineControlsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerGetLineControlsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerGetLineControlsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerGetLineInfoA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerGetLineInfoA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerGetLineInfoW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerGetLineInfoW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerOpen は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerOpen は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mixerSetControlDetails は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mixerSetControlDetails は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmDrvInstall は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmDrvInstall は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmGetCurrentTask は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmGetCurrentTask は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmTaskBlock は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmTaskBlock は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmTaskCreate は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmTaskCreate は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmTaskSignal は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmTaskSignal は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmTaskYield は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmTaskYield は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioAdvance は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioAdvance は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioAscend は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioAscend は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioCreateChunk は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioCreateChunk は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioDescend は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioDescend は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioFlush は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioFlush は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioGetInfo は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioGetInfo は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioInstallIOProcA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioInstallIOProcA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioInstallIOProcW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioInstallIOProcW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioOpenA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioOpenA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioOpenW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioOpenW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioRead は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioRead は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioRenameA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioRenameA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioRenameW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioRenameW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioSeek は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioSeek は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioSendMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioSendMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioSetBuffer は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioSetBuffer は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioSetInfo は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioSetInfo は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioStringToFOURCCA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioStringToFOURCCA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioStringToFOURCCW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioStringToFOURCCW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_mmioWrite は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: mmioWrite は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_sndPlaySoundA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: sndPlaySoundA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_sndPlaySoundW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: sndPlaySoundW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_timeBeginPeriod は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: timeBeginPeriod は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_timeEndPeriod は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: timeEndPeriod は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_timeGetDevCaps は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: timeGetDevCaps は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_timeGetSystemTime は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: timeGetSystemTime は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_timeGetTime は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: timeGetTime は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_timeKillEvent は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: timeKillEvent は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_timeSetEvent は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: timeSetEvent は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInAddBuffer は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInAddBuffer は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInGetErrorTextA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInGetErrorTextA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInGetErrorTextW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInGetErrorTextW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInGetID は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInGetID は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInGetPosition は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInGetPosition は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInOpen は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInOpen は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInPrepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInPrepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInReset は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInReset は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInStart は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInStart は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInStop は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInStop は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveInUnprepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveInUnprepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutBreakLoop は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutBreakLoop は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutClose は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutGetDevCapsA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutGetDevCapsW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutGetErrorTextA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutGetErrorTextA は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutGetErrorTextW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutGetErrorTextW は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutGetID は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutGetID は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutGetNumDevs は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutGetPitch は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutGetPitch は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutGetPlaybackRate は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutGetPlaybackRate は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutGetPosition は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutGetPosition は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutGetVolume は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutGetVolume は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutMessage は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutOpen は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutOpen は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutPause は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutPause は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutPrepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutPrepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutReset は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutReset は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutRestart は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutRestart は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutSetPitch は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutSetPitch は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutSetPlaybackRate は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutSetPlaybackRate は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutSetVolume は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutSetVolume は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutUnprepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutUnprepareHeader は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: __imp_waveOutWrite は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINMM.dll) : warning LNK4006: waveOutWrite は winmm.lib(WINMM.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(urlmon.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR は d3d12.lib(d3d12.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WS2_32.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR は d3d12.lib(d3d12.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WININET.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR は d3d12.lib(d3d12.dll) で定義されています。2 つ目以降の定義は無視されます。
+Photon-cpp_vc16_release_windows_mt_x64.lib(WINHTTP.dll) : warning LNK4006: __NULL_IMPORT_DESCRIPTOR は d3d12.lib(d3d12.dll) で定義されています。2 つ目以降の定義は無視されます。
+  k2EngineLow.vcxproj -> C:\git\LLSIFAS\LLSIFAS\GameTemplate\exlib\x64\Release\k2EngineLow.lib
