@@ -1,0 +1,30 @@
+﻿  PMXRender.cpp
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,13): warning C4311: '型キャスト': ポインターを 'const _Ty *' から 'int' へ切り詰めます。
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,13): warning C4311:         with
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,13): warning C4311:         [
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,13): warning C4311:             _Ty=nsK2EngineLow::PMXMaterial
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,13): warning C4311:         ]
+  (ソース ファイル '/PMXRender.cpp' をコンパイルしています)
+  
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,13): warning C4302: '型キャスト': 'const _Ty *' から 'int' へ切り詰めます。
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,13): warning C4302:         with
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,13): warning C4302:         [
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,13): warning C4302:             _Ty=nsK2EngineLow::PMXMaterial
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,13): warning C4302:         ]
+  (ソース ファイル '/PMXRender.cpp' をコンパイルしています)
+  
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,25): warning C4311: '型キャスト': ポインターを 'const _Ty *' から 'int' へ切り詰めます。
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,25): warning C4311:         with
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,25): warning C4311:         [
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,25): warning C4311:             _Ty=nsK2EngineLow::PMXMaterial
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,25): warning C4311:         ]
+  (ソース ファイル '/PMXRender.cpp' をコンパイルしています)
+  
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,25): warning C4302: '型キャスト': 'const _Ty *' から 'int' へ切り詰めます。
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,25): warning C4302:         with
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,25): warning C4302:         [
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,25): warning C4302:             _Ty=nsK2EngineLow::PMXMaterial
+C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\k2EngineLow\PMXRender.cpp(194,25): warning C4302:         ]
+  (ソース ファイル '/PMXRender.cpp' をコンパイルしています)
+  
+  k2EngineLow.vcxproj -> C:\git\IzumidaEngine\IzumidaEngine\GameTemplate\exlib\x64\Debug\k2EngineLow.lib
